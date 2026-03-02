@@ -1,0 +1,289 @@
+{
+  "color-contrast": {
+    "Create New Software Statement - Step 1": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 1",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 1 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 1 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 2": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 2",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 2 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 2 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 3": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 3",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 3 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 3 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 4": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 4",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Create New Software Statement - Step 4 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Software Statement - Step 4 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Edit Authorisation Server": {
+      "impact": "serious",
+      "pageName": "Edit Authorisation Server",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers/f256faed-37a7-4f6d-a6d9-dae056fd5c79#details",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          "b[data-v-b2f5f845=\"\"]"
+        ],
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Domain Users Settings - New Form Open": {
+      "impact": "serious",
+      "pageName": "Domain Users Settings - New Form Open",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/domainusersettings",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ],
+        [
+          ".v-list-item--active > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-title.nav-item-text[data-testid=\"nav-item-text\"]"
+        ]
+      ]
+    },
+    "Domain Users Settings - New Form Filled": {
+      "impact": "serious",
+      "pageName": "Domain Users Settings - New Form Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/domainusersettings",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ],
+        [
+          ".v-list-item--active > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-title.nav-item-text[data-testid=\"nav-item-text\"]"
+        ]
+      ]
+    },
+    "Organisation Certificates": {
+      "impact": "serious",
+      "pageName": "Organisation Certificates",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/certificates",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 3,
+      "target": [
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(10) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(11) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(12) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ]
+      ]
+    },
+    "Organisation Certificates Menu": {
+      "impact": "serious",
+      "pageName": "Organisation Certificates Menu",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/certificates",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 3,
+      "target": [
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(11) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(12) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Organisation Applications": {
+      "impact": "serious",
+      "pageName": "Organisation Applications",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".v-card.v-card--link.v-card--border:nth-child(18) > .justify-space-between.w-100.align-center > .bg-icon-accent.v-avatar[data-testid=\"card-avatar\"] > h3"
+        ]
+      ]
+    },
+    "Organisation Application New Modal": {
+      "impact": "serious",
+      "pageName": "Organisation Application New Modal",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/softwarestatements",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          ".v-card--link.v-card--border.v-card--variant-text:nth-child(18) > .justify-space-between.w-100.align-center > .bg-icon-accent.v-avatar[data-testid=\"card-avatar\"] > h3"
+        ],
+        [
+          "a[href$=\"www.raidiam.com\"]"
+        ]
+      ]
+    },
+    "Organisation Authority Claims": {
+      "impact": "serious",
+      "pageName": "Organisation Authority Claims",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/softwarestatements/19e43547-f231-4d86-8a3c-ba5ada0ce1d7#details",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          ".bg-button-quaternary > b[data-v-b2f5f845=\"\"]"
+        ],
+        [
+          ".bg-button-error > b[data-v-b2f5f845=\"\"]"
+        ]
+      ]
+    },
+    "Organisation Application Certificates": {
+      "impact": "serious",
+      "pageName": "Organisation Application Certificates",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/softwarestatements/19e43547-f231-4d86-8a3c-ba5ada0ce1d7#app-certificates",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 6,
+      "target": [
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(7) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(8) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(9) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(10) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(11) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ],
+        [
+          ".v-data-table__tr.v-data-table__tr--clickable:nth-child(12) > td:nth-child(4) > .color-text-placeholder.description-cell.description-empty"
+        ]
+      ]
+    },
+    "Organisation Authority Domain Claims": {
+      "impact": "serious",
+      "pageName": "Organisation Authority Domain Claims",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/asdfasdfa/authorityDomainClaims",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          ".tw\\:hidden"
+        ],
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Authorisation Domains - New Form": {
+      "impact": "serious",
+      "pageName": "Authorisation Domains - New Form",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Domain Roles - View Form": {
+      "impact": "serious",
+      "pageName": "Domain Roles - View Form",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    }
+  }
+}

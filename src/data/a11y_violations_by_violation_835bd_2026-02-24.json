@@ -1,0 +1,175 @@
+{
+  "color-contrast": {
+    "Create New Authorisation Server - Step 1": {
+      "impact": "serious",
+      "pageName": "Create New Authorisation Server - Step 1",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Authorisation Server - Step 1 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Authorisation Server - Step 1 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Authorisation Server - Step 2": {
+      "impact": "serious",
+      "pageName": "Create New Authorisation Server - Step 2",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Authorisation Server - Step 2 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Authorisation Server - Step 2 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Authorisation Server - Step 3": {
+      "impact": "serious",
+      "pageName": "Create New Authorisation Server - Step 3",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Authorisation Server - Step 3 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Authorisation Server - Step 3 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations/d8a7c750-1e08-4ddd-8a2a-91a28ea55e7a/authorisationservers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Terms & Conditions": {
+      "impact": "serious",
+      "pageName": "Terms & Conditions",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/termsAndConditions",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          "#input-v-104-label"
+        ]
+      ]
+    },
+    "Create New Organisation - Step 1": {
+      "impact": "serious",
+      "pageName": "Create New Organisation - Step 1",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Organisation - Step 1 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Organisation - Step 1 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Organisation - Step 2": {
+      "impact": "serious",
+      "pageName": "Create New Organisation - Step 2",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Create New Organisation - Step 2 Filled": {
+      "impact": "serious",
+      "pageName": "Create New Organisation - Step 2 Filled",
+      "pageUrl": "https://web.sandbox.raidiam.io/organisations",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Resource Flags": {
+      "impact": "serious",
+      "pageName": "Resource Flags",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/resourceflags#authorisation-servers",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    },
+    "Federation Metadata": {
+      "impact": "serious",
+      "pageName": "Federation Metadata",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/federations/24bf4023-4eb8-48f5-a2c8-664730b893c5/federationdetails#metadata",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 2,
+      "target": [
+        [
+          "div[contenteditable=\"false\"]"
+        ],
+        [
+          ".jsoneditor-append > td > .jsoneditor-readonly"
+        ]
+      ]
+    },
+    "Domain Roles - New Form": {
+      "impact": "serious",
+      "pageName": "Domain Roles - New Form",
+      "pageUrl": "https://web.sandbox.raidiam.io/references/",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "count": 1,
+      "target": [
+        [
+          ".color-text-quaternary"
+        ]
+      ]
+    }
+  }
+}
